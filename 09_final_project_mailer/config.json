@@ -1,0 +1,5 @@
+{
+    "mail.ru": {"host": "smtp.mail.ru", "port": 587},
+    "gmail.com": {"host": "smtp.gmail.com", "port": 587},
+    "yandex.ru": {"host": "smtp.yandex.ru", "port": 465}
+}
