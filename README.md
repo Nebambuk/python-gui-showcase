@@ -15,14 +15,17 @@
 
   ### Final Project: Почтовый клиент (Mailer)
   ![Mailer Interface](assets/mailer.png)
+
   *Интерфейс приложения для автоматизации рассылок с поддержкой вложений и настройкой SMTP.*
 
   ### Mini Text Editor
   ![Text Editor](assets/editor.png)
+
   *Мини-редактор текста с поддержкой изменения шрифтов, начертания и цвета (Tkinter).*
 
   ### Interactive Canvas & Turtle Art
   ![BMI](assets/metrics.png)
+  
   *Программа собирает данные пользователя и рассчитывает индекс массы тела по росту, весу и возрасту.*
 
 </details>
